@@ -53,14 +53,14 @@ However, our posts table does not support soft deletes. Let's instruct our confi
 
 return [
 
-    '*' => [
+    '*' => [ // Default configurations for all models
         'path' => app_path('Models'),
         'namespace' => 'App\Models',
         'soft_deletes' => true,
     ],
 
     'posts' => [
-        'soft_deletes' => false,
+        'soft_deletes' => false, // Overrides default configuration for soft deletes only
     ],
 
 ];
@@ -94,15 +94,15 @@ return [
         'soft_deletes' => true,
     ],
 
-    'blog' => [
-        'posts' => [
-            'soft_deletes' => false,
+    'blog' => [ // Schema
+        'posts' => [ // Table
+            'soft_deletes' => false, // Override
         ],
     ],
 
     'forum' => [
         'posts' => [
-            'soft_deletes' => true,
+            'soft_deletes' => true, // It's the same value as the default configuration. It's here for demonstration purposes
         ],
     ],
 
