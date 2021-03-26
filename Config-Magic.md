@@ -66,7 +66,7 @@ return [
 ];
 ```
 
-By doing this, the whenever a table with name `posts` is being analysed, soft deletes will be turned off for its model. The model `path` and its `namespace` would still be the ones from the `*` configuration.
+By doing this, whenever a table with name `posts` is being analysed, soft deletes will be turned off for its model. The model `path` and its `namespace` would still be the ones from the `*` configuration.
 
 And this is the way our config magic works.
 
